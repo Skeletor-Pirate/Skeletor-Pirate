@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,19,25,30&height=240&section=header&text=SAKSHAM%20CHAWLA&fontSize=52&fontAlignY=38&desc=Systems%20Architecture%20%E2%80%A2%20Autonomous%20AI%20%E2%80%A2%20Post-Quantum%20Engineering&descFontSize=18&descAlignY=62&fontColor=ffffff&stroke=00f2fe&strokeWidth=1" width="100%" alt="Saksham Chawla - Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,19,25,30&height=240&section=header&text=SAKSHAM%20CHAWLA&fontSize=52&fontAlignY=38&desc=Systems%20Architecture%20%E2%80%A2%20Low-Latency%20C%2B%2B%20%E2%80%A2%20Post-Quantum%20%26%20AppSec&descFontSize=18&descAlignY=62&fontColor=ffffff&stroke=00f2fe&strokeWidth=1" width="100%" alt="Saksham Chawla - Header Banner" />
 
 <p align="center">
   <a href="https://github.com/Skeletor-Pirate">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00F2FE&center=true&vCenter=true&width=750&lines=Building+Carbon-Aware+Post-Quantum+Control+Planes+(Go);Architecting+Stateful+Multi-Agent+Workflows+(LangGraph);Developing+Bioinformatics+Security+Engines;Contributing+to+OpenMRS%2C+Django%2C+and+AppSec+Sandboxes;Software+Engineering+Intern+%40GridSphere" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00F2FE&center=true&vCenter=true&width=780&lines=Building+Carbon-Aware+Post-Quantum+Control+Planes+(Go);Engineering+C%2B%2B20+HFT+Order+Books+%26+ITCH+5.0+Parsers;Merged+OSS+Contributor+%40OWASP%2C+Watchdog%2C+AnyPS5+%26+CareSentry;Architecting+eBPF+Blast-Radius+%26+Multi-Agent+AI+Systems;Software+Development+Intern+%40GridSphere" alt="Typing SVG" />
   </a>
 </p>
 
@@ -34,11 +34,11 @@
 ```yaml
 Operator: Saksham Chawla
 Alias: Skeletor-Pirate
-Specialization: Systems Engineering • Post-Quantum Cryptography • AI & Multi-Agent Systems • Full-Stack
+Specialization: Low-Latency C++20 • Go Systems • Post-Quantum Cryptography • AppSec • Multi-Agent AI
 Education: B.Tech in Computer Science & Engineering @ Graphic Era University [SGPA: 9.0 / 8.95] (Class of 2029)
-Experience: 
+Experience:
   - Software Development Intern @ GridSphere (Full-Stack React/Node.js features, API endpoints & production integrations)
-Core Philosophy: "Build, benchmark, and ship verifiable systems end-to-end."
+Core Philosophy: "Build, fuzz, benchmark, and ship verifiable systems end-to-end."
 ```
 
 ---
@@ -53,7 +53,6 @@ Core Philosophy: "Build, benchmark, and ship verifiable systems end-to-end."
       <ul>
         <li><b>Grid-Aware Scheduling:</b> Defers heavy ML-KEM post-quantum batch workloads until regional power grid carbon intensity is lowest.</li>
         <li><b>High-Throughput Concurrency:</b> Built in Go with SQLite WAL mode, Prometheus instrumentation, and carbon telemetry metrics.</li>
-        <li><b>Zero-Emission Cryptography:</b> Combines post-quantum key encapsulation with emission-minimized job dispatch.</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
@@ -63,74 +62,96 @@ Core Philosophy: "Build, benchmark, and ship verifiable systems end-to-end."
       </p>
     </td>
     <td width="50%" valign="top">
+      <h3>📈 <a href="https://github.com/Skeletor-Pirate/itchstream">itchstream</a> & <a href="https://github.com/Skeletor-Pirate/fastbook">fastbook</a></h3>
+      <p><b>Ultra-Low-Latency C++20 Market Data & Matching Engine</b></p>
+      <ul>
+        <li><b>itchstream:</b> C++20 NASDAQ TotalView-ITCH 5.0 parser, dump, and paced replayer using <code>mmap</code>, length-validated walks, ASan/UBSan, and fuzzing.</li>
+        <li><b>fastbook:</b> Deterministic C++20 Limit Order Book & Matching Engine with Price-Time FIFO priority.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/C%2B%2B20-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+        <img src="https://img.shields.io/badge/HFT-ITCH_5.0_%26_LOB-00F2FE?style=flat-square" />
+        <img src="https://img.shields.io/badge/Sanitizers-ASan_%2F_UBSan-red?style=flat-square" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛡️ <a href="https://github.com/Skeletor-Pirate/blast-radius-engine">blast-radius-engine</a></h3>
+      <p><b>Real-Time eBPF Cloud & Identity Blast-Radius Containment Engine</b></p>
+      <ul>
+        <li><b>eBPF Telemetry:</b> Real-time kernel-level observability to contain cloud and identity lateral movement.</li>
+        <li><b>AI-Assisted Triage:</b> Integrated with Sarvam AI for rapid incident blast-radius analysis.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Kernel-eBPF-orange?style=flat-square" />
+        <img src="https://img.shields.io/badge/Security-Blast_Radius-crimson?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h3>🧠 <a href="https://github.com/Skeletor-Pirate/glassbox">glassbox</a></h3>
       <p><b>Obsidian "Glass Box" Neural Vault & Agent Orchestrator</b></p>
       <ul>
         <li><b>Visual Compute Engine:</b> Maps transparent neural nodes directly to markdown files in an Obsidian vault with wikilinks as synapses.</li>
         <li><b>Stateful Orchestration:</b> LangGraph routing engine delegating complex refactoring and deep research to specialized execution vaults.</li>
-        <li><b>Sandboxed Execution:</b> Safe runtime environment for autonomous agents to execute and evaluate code safely.</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
         <img src="https://img.shields.io/badge/LangGraph-Stateful_Agents-blueviolet?style=flat-square" />
         <img src="https://img.shields.io/badge/Obsidian-Graph_Vault-7C3AED?style=flat-square&logo=obsidian&logoColor=white" />
-        <img src="https://img.shields.io/badge/Security-Sandboxed_Runtime-red?style=flat-square" />
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛡️ <a href="https://github.com/Skeletor-Pirate/Genome_Firewall">Genome_Firewall</a></h3>
-      <p><b>Genomic Sequence Security & Defense Framework</b></p>
+      <h3>🐆 <a href="https://github.com/Skeletor-Pirate/WildWatch-AI">WildWatch-AI</a></h3>
+      <p><b>NVIDIA NIM & Nemotron Wildlife Early Warning Network</b></p>
       <ul>
-        <li><b>Bio-Data Inspection:</b> High-performance parsing and threat analysis for synthetic DNA/RNA sequence data.</li>
-        <li><b>Security Guardrails:</b> Algorithmic screening to detect anomalous biological constructs and potential biosecurity vulnerabilities.</li>
+        <li><b>Edge & Vision AI:</b> Powered by NVIDIA NIM & Nemotron for real-time wildlife conflict mitigation and early warning alerts.</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Bioinformatics-Genomic_Security-teal?style=flat-square" />
-        <img src="https://img.shields.io/badge/Security-Pattern_Screening-crimson?style=flat-square" />
+        <img src="https://img.shields.io/badge/NVIDIA-NIM_%26_Nemotron-76B900?style=flat-square&logo=nvidia&logoColor=white" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>✨ <a href="https://github.com/Skeletor-Pirate/Auric">Auric</a></h3>
-      <p><b>High-Performance Data Intelligence & Reasoning Pipelines</b></p>
+      <h3>🧬 <a href="https://github.com/Skeletor-Pirate/Genome_Firewall">Genome_Firewall</a></h3>
+      <p><b>Genomic Sequence Security & Biosecurity Screening</b></p>
       <ul>
-        <li>Modular agentic pipelines for synthetic data generation, structured dataset curation, and benchmark evaluation.</li>
-        <li>Fast local reasoning loops and dataset quality scoring engines.</li>
+        <li><b>Bio-Data Inspection:</b> C++ & Python sequence screening engine with a local biosecurity web console and JSON report pipeline.</li>
       </ul>
       <p>
+        <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/AI-Data_Intelligence-blueviolet?style=flat-square" />
-        <img src="https://img.shields.io/badge/JSON-Dataset_Harness-blue?style=flat-square" />
+        <img src="https://img.shields.io/badge/Security-Biosecurity-teal?style=flat-square" />
       </p>
     </td>
   </tr>
+</table>
+
+---
+
+## 🌐 `VERIFIED OPEN SOURCE CONTRIBUTIONS (MERGED & ACTIVE PRs)`
+
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>❄️ <a href="https://github.com/Skeletor-Pirate/ice">ice</a></h3>
-      <p><b>High-Performance Caching & Backend Security Engine</b></p>
+      <h4>🔒 OWASP & Application Security</h4>
       <ul>
-        <li>Lightweight backend database caching and security evaluation harness.</li>
-        <li>Optimized query throughput and structured verification test suites.</li>
+        <li><a href="https://github.com/OWASP/cve-lite-cli/pulls?q=author%3ASkeletor-Pirate"><b>OWASP/cve-lite-cli</b></a> — 3 Merged PRs (<code>#1870</code>, <code>#1700</code>, <code>#1687</code>) fixing CLI empty-scan errors, <code>--prod-only</code> reporting &amp; test type gates.</li>
+        <li><a href="https://github.com/OWASP/CheatSheetSeries/pulls?q=author%3ASkeletor-Pirate"><b>OWASP/CheatSheetSeries</b></a> — 3 Merged PRs (<code>#2954</code>, <code>#2953</code>, <code>#2904</code>) refining XML Security &amp; XXE Prevention guidance.</li>
+        <li><a href="https://github.com/DefectDojo/django-DefectDojo/pull/16711"><b>DefectDojo/django-DefectDojo</b></a> &amp; <a href="https://github.com/juice-shop/multi-juicer/pull/614"><b>juice-shop/multi-juicer</b></a> — Active PRs on API key handling &amp; Kubernetes <code>NetworkPolicy</code> isolation.</li>
       </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Database-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
-        <img src="https://img.shields.io/badge/Testing-Security_Tool-blue?style=flat-square" />
-      </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🇮🇳 <a href="https://github.com/Skeletor-Pirate/bharat-strategix-fixed">bharat-strategix</a></h3>
-      <p><b>Strategic Computational Intelligence Platform</b></p>
+      <h4>⚙️ Systems, C++ &amp; Python Infrastructure</h4>
       <ul>
-        <li>Computational modeling and strategic analysis engine built for complex multi-parameter simulations.</li>
-        <li>Clean modularized data ingestion and execution logic.</li>
+        <li><a href="https://github.com/gorakhargosh/watchdog/pulls?q=author%3ASkeletor-Pirate"><b>gorakhargosh/watchdog</b></a> — 2 Merged PRs (<code>#1410</code>, <code>#1374</code>) making Windows file lifecycle tests deterministic &amp; deflaking delayed queue assertions.</li>
+        <li><a href="https://github.com/boykopovar/AnyPS5/pull/14295"><b>boykopovar/AnyPS5</b></a> — Merged PR (<code>#14295</code>) in C++ fixing <code>libSceAgc</code> inactive workload stream packet handling from DCB calls.</li>
+        <li><a href="https://github.com/FROSTY-MUG/CareSentry/pulls?q=author%3ASkeletor-Pirate"><b>FROSTY-MUG/CareSentry</b></a> — 3 Merged PRs (<code>#7</code>, <code>#6</code>, <code>#4</code>) for Hermes Studio attention workbench &amp; deterministic clinical gate.</li>
+        <li><a href="https://github.com/openmrs/openmrs-core/pulls?q=author%3ASkeletor-Pirate"><b>openmrs/openmrs-core</b></a> — Active PRs (<code>#6807</code>, <code>#6805</code>, <code>#6804</code>, <code>#6714</code>) on core clinical logic &amp; JUnit coverage.</li>
       </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Analytics-Strategic_Compute-FF9933?style=flat-square" />
-      </p>
     </td>
   </tr>
 </table>
@@ -139,53 +160,9 @@ Core Philosophy: "Build, benchmark, and ship verifiable systems end-to-end."
 
 ## 💼 `INDUSTRY & INTERNSHIP ENGINEERING @ GRIDSPHERE`
 
-<p align="left">
-Key engineering accomplishments delivered as a <b>Software Development Intern</b> at <b>GridSphere</b> (Jan 2026 – Present):
-</p>
-
 - 🚀 **Full-Stack Feature Delivery**: Implemented and shipped production-grade features across React frontend and Node.js backend endpoints.
 - 🔌 **API Integration & Core Logic**: Integrated third-party APIs into live applications, ensuring low-latency response cycles and clean error resilience.
 - 🛠️ **Production Diagnostics & Quality**: Debugged and resolved user-facing defects directly in production code with comprehensive test validation and CI/CD reviews.
-
----
-
-## 🌐 `VERIFIED OPEN SOURCE & SECURITY CONTRIBUTIONS`
-
-<div align="center">
-<p align="left">
-Hands-on engagements, upstream inspections, and contributions across major open-source ecosystems:
-</p>
-
-<table width="100%">
-  <tr>
-    <td width="33%" valign="top">
-      <h4>🏥 Healthcare & Global Goods</h4>
-      <ul>
-        <li><a href="https://github.com/Skeletor-Pirate/openmrs-core"><b>OpenMRS Core</b></a> — Global medical record system backend architecture.</li>
-        <li><a href="https://github.com/Skeletor-Pirate/openmrs-esm-core"><b>OpenMRS ESM Core</b></a> — Microfrontend 3.0 frontend platform.</li>
-        <li><a href="https://github.com/Skeletor-Pirate/openmrs-module-webservices.rest"><b>OpenMRS REST API</b></a> — Enterprise RESTful web services.</li>
-      </ul>
-    </td>
-    <td width="33%" valign="top">
-      <h4>🐍 Web & Testing Ecosystems</h4>
-      <ul>
-        <li><a href="https://github.com/Skeletor-Pirate/django"><b>Django</b></a> — Web framework internals & asynchronous handlers.</li>
-        <li><a href="https://github.com/Skeletor-Pirate/wagtail"><b>Wagtail CMS</b></a> — Enterprise Django content management system.</li>
-        <li><a href="https://github.com/Skeletor-Pirate/pytest"><b>Pytest</b></a> — Python testing and assertion harnesses.</li>
-      </ul>
-    </td>
-    <td width="33%" valign="top">
-      <h4>🔒 Application Security & AppSec</h4>
-      <ul>
-        <li><a href="https://github.com/Skeletor-Pirate/juice-shop"><b>OWASP Juice Shop</b></a> — Modern web application security testing.</li>
-        <li><a href="https://github.com/Skeletor-Pirate/WebGoat"><b>OWASP WebGoat</b></a> — Hands-on vulnerability analysis.</li>
-        <li><a href="https://github.com/Skeletor-Pirate/CheatSheetSeries"><b>OWASP Cheat Sheet</b></a> — AppSec best practices & defenses.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-</div>
 
 ---
 
@@ -195,7 +172,7 @@ Hands-on engagements, upstream inspections, and contributions across major open-
 
 ### 💻 Languages
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=go,python,ts,js,c,java,bash&theme=dark" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=cpp,go,python,ts,js,c,java,bash&theme=dark" alt="Languages" />
 </p>
 
 ### ⚙️ Systems, Backend & Cloud Infrastructure
@@ -204,8 +181,9 @@ Hands-on engagements, upstream inspections, and contributions across major open-
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Post--Quantum_PQC-ML--KEM_768-00ADD8?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Low--Latency-C%2B%2B20_%2F_mmap-00599C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Kernel-eBPF-orange?style=for-the-badge" />
   <img src="https://img.shields.io/badge/LangGraph-Stateful_Workflows-blueviolet?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/REST_APIs-OpenAPI_%26_Django_REST-092E20?style=for-the-badge&logo=django&logoColor=white" />
 </p>
 
 ### 🗄️ Databases & Telemetry
@@ -252,7 +230,7 @@ Hands-on engagements, upstream inspections, and contributions across major open-
 <div align="center">
 
 <p align="center">
-  <b>Let's collaborate on post-quantum systems, distributed backends, or agentic architectures!</b>
+  <b>Let's collaborate on low-latency C++ systems, post-quantum infrastructure, AppSec, or multi-agent architectures!</b>
 </p>
 
 <p align="center">
