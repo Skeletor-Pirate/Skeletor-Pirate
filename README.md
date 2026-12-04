@@ -144,7 +144,7 @@ Core Philosophy: "Build, fuzz, benchmark, and ship verifiable systems end-to-end
     <td width="50%" valign="top">
       <h4>🔒 OWASP & Application Security</h4>
       <ul>
-        <li><a href="https://github.com/OWASP/cve-lite-cli/pulls?q=author%3ASkeletor-Pirate"><b>OWASP/cve-lite-cli</b></a> — 3 Merged PRs (<code>#1870</code>, <code>#1700</code>, <code>#1687</code>) fixing CLI empty-scan errors, <code>--prod-only</code> reporting &amp; test type gates.</li>
+        <li><a href="https://github.com/OWASP/cve-lite-cli/pulls?q=author%3ASkeletor-Pirate"><b>OWASP/cve-lite-cli</b></a> — 4 Merged PRs (<code>#1891</code>, <code>#1870</code>, <code>#1700</code>, <code>#1687</code>) fixing CLI empty-scan errors, <code>--prod-only</code> reporting, multi-folder JSON output &amp; test type gates.</li>
         <li><a href="https://github.com/OWASP/CheatSheetSeries/pulls?q=author%3ASkeletor-Pirate"><b>OWASP/CheatSheetSeries</b></a> — 3 Merged PRs (<code>#2954</code>, <code>#2953</code>, <code>#2904</code>) refining XML Security &amp; XXE Prevention guidance, plus <a href="https://github.com/OWASP/CheatSheetSeries/pull/3101"><code>#3101</code></a> in review for server-side enforcement &amp; conversation integrity in the LLM Prompt Injection sheet.</li>
         <li><a href="https://github.com/DefectDojo/django-DefectDojo/pull/16711"><b>DefectDojo/django-DefectDojo</b></a> &amp; <a href="https://github.com/juice-shop/multi-juicer/pull/614"><b>juice-shop/multi-juicer</b></a> — Active PRs on API key handling &amp; Kubernetes <code>NetworkPolicy</code> isolation.</li>
       </ul>
@@ -152,10 +152,10 @@ Core Philosophy: "Build, fuzz, benchmark, and ship verifiable systems end-to-end
     <td width="50%" valign="top">
       <h4>⚙️ Systems, C++ &amp; Python Infrastructure</h4>
       <ul>
-        <li><a href="https://github.com/gorakhargosh/watchdog/pulls?q=author%3ASkeletor-Pirate"><b>gorakhargosh/watchdog</b></a> — 2 Merged PRs (<code>#1410</code>, <code>#1374</code>) making Windows file lifecycle tests deterministic &amp; deflaking delayed queue assertions.</li>
+        <li><a href="https://github.com/gorakhargosh/watchdog/pulls?q=author%3ASkeletor-Pirate"><b>gorakhargosh/watchdog</b></a> — 6 Merged PRs (<code>#1410</code>, <code>#1374</code>, <code>#1218</code>, <code>#1215</code>, <code>#1210</code>, <code>#1207</code>) making Windows file lifecycle tests deterministic, deflaking queue assertions, adding <code>win_arm64</code> wheels &amp; fixing a Windows reader race.</li>
         <li><a href="https://github.com/boykopovar/AnyPS5/pull/14295"><b>boykopovar/AnyPS5</b></a> — Merged PR (<code>#14295</code>) in C++ fixing <code>libSceAgc</code> inactive workload stream packet handling from DCB calls.</li>
-        <li><a href="https://github.com/FROSTY-MUG/CareSentry/pulls?q=author%3ASkeletor-Pirate"><b>FROSTY-MUG/CareSentry</b></a> — 3 Merged PRs (<code>#7</code>, <code>#6</code>, <code>#4</code>) for Hermes Studio attention workbench &amp; deterministic clinical gate.</li>
-        <li><a href="https://github.com/openmrs/openmrs-core/pulls?q=author%3ASkeletor-Pirate"><b>openmrs/openmrs-core</b></a> — Active PRs (<code>#6807</code>, <code>#6805</code>, <code>#6714</code>) on core clinical logic &amp; JUnit coverage.</li>
+        <li><a href="https://github.com/FROSTY-MUG/CareSentry/pulls?q=author%3ASkeletor-Pirate"><b>FROSTY-MUG/CareSentry</b></a> — 4 Merged PRs (<code>#7</code>, <code>#6</code>, <code>#4</code>, <code>#1</code>) for Hermes Studio attention workbench &amp; deterministic clinical gate.</li>
+        <li><a href="https://github.com/openmrs/openmrs-core/pulls?q=author%3ASkeletor-Pirate"><b>openmrs/openmrs-core</b></a> — Active PRs (<code>#6807</code>, <code>#6805</code>, <code>#6714</code>, <code>#6452</code>, <code>#6451</code>) on core clinical logic &amp; JUnit coverage.</li>
       </ul>
     </td>
   </tr>
