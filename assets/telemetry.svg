@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Telemetry: 362 contributions, 8 day streak, 201 LeetCode problems solved.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0E13"/>
+      <stop offset="1" stop-color="#070b10"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6EF2C4" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#6EF2C4" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#6EF2C4" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="318" rx="14" fill="url(#bg)" stroke="#16242e"/>
+  <rect x="1" y="1" width="1198" height="318" rx="14" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="1.2" fill="url(#edge)"/>
+
+  <circle cx="32" cy="32" r="4" fill="#6EF2C4">
+    <animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="46" y="36" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="2.2" fill="#6EF2C4">TELEMETRY / LIVE</text>
+  <text x="1168" y="36" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" letter-spacing="1.6" fill="#5c6b78">UPDATED Dec 04, 2026</text>
+
+  <text x="32" y="84" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" letter-spacing="2" fill="#94A3B0">GITHUB · LAST 12 MONTHS</text>
+  <text x="30" y="140" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-2" fill="#E9EEF4">362</text>
+  <text x="34" y="160" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8" letter-spacing="2" fill="#5c6b78">CONTRIBUTIONS</text>
+
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+    <text x="200" y="112" font-size="9" letter-spacing="1.6" fill="#5c6b78">CURRENT STREAK</text>
+    <text x="200" y="138" font-size="22" font-weight="700" fill="#E9EEF4" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">8<tspan font-size="10" font-weight="400" fill="#94A3B0" dx="4">days</tspan></text>
+
+    <text x="360" y="112" font-size="9" letter-spacing="1.6" fill="#5c6b78">LONGEST STREAK</text>
+    <text x="360" y="138" font-size="22" font-weight="700" fill="#E9EEF4" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">13<tspan font-size="10" font-weight="400" fill="#94A3B0" dx="4">days</tspan></text>
+
+    <text x="520" y="112" font-size="9" letter-spacing="1.6" fill="#5c6b78">PUBLIC REPOS</text>
+    <text x="520" y="138" font-size="22" font-weight="700" fill="#E9EEF4" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">34</text>
+
+    <text x="620" y="112" font-size="9" letter-spacing="1.6" fill="#5c6b78">STARS</text>
+    <text x="620" y="138" font-size="22" font-weight="700" fill="#E9EEF4" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">1</text>
+  </g>
+
+  <text x="32" y="248" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" letter-spacing="1.8" fill="#5c6b78">WEEKLY ACTIVITY</text>
+    <g>
+      <rect x="32" y="294" width="34" height="2" rx="2" fill="#6EF2C4" fill-opacity="0.2">
+        <animate attributeName="height" from="1" to="2" dur="0.8s" begin="0s" fill="freeze"/>
+        <animate attributeName="y" from="295" to="294" dur="0.8s" begin="0s" fill="freeze"/>
+      </rect>
+    </g>
+    <g>
+      <rect x="82" y="282" width="34" height="14" rx="2" fill="#6EF2C4" fill-opacity="0.4">
+        <animate attributeName="height" from="1" to="14" dur="0.8s" begin="0.05s" fill="freeze"/>
+        <animate attributeName="y" from="295" to="282" dur="0.8s" begin="0.05s" fill="freeze"/>
+      </rect>
+    </g>
+    <g>
+      <rect x="132" y="289" width="34" height="7" rx="2" fill="#6EF2C4" fill-opacity="0.3">
+        <animate attributeName="height" from="1" to="7" dur="0.8s" begin="0.1s" fill="freeze"/>
+        <animate attributeName="y" from="295" to="289" dur="0.8s" begin="0.1s" fill="freeze"/>
+      </rect>
+    </g>
+    <g>
+      <rect x="182" y="254" width="34" height="42" rx="2" fill="#6EF2C4" fill-opacity="0.7">
+        <animate attributeName="height" from="1" to="42" dur="0.8s" begin="0.15000000000000002s" fill="freeze"/>
+        <animate attributeName="y" from="295" to="254" dur="0.8s" begin="0.15000000000000002s" fill="freeze"/>
+      </rect>
+    </g>
+    <g>
+      <rect x="232" y="279.2" width="34" height="16.8" rx="2" fill="#6EF2C4" fill-opacity="0.4">
+        <animate attributeName="height" from="1" to="16.8" dur="0.8s" begin="0.2s" fill="freeze"/>
+        <animate attributeName="y" from="295" to="279.2" dur="0.8s" begin="0.2s" fill="freeze"/>
+      </rect>
+    </g>
+    <g>
+      <rect x="282" y="284.8" width="34" height="11.2" rx="2" fill="#6EF2C4" fill-opacity="0.3">
+        <animate attributeName="height" from="1" to="11.2" dur="0.8s" begin="0.25s" fill="freeze"/>
+        <animate attributeName="y" from="295" to="284.8" dur="0.8s" begin="0.25s" fill="freeze"/>
+      </rect>
+    </g>
+    <g>
+      <rect x="332" y="256.8" width="34" height="39.2" rx="2" fill="#6EF2C4" fill-opacity="0.7">
+        <animate attributeName="height" from="1" to="39.2" dur="0.8s" begin="0.30000000000000004s" fill="freeze"/>
+        <animate attributeName="y" from="295" to="256.8" dur="0.8s" begin="0.30000000000000004s" fill="freeze"/>
+      </rect>
+    </g>
+    <g>
+      <rect x="382" y="261" width="34" height="35" rx="2" fill="#6EF2C4" fill-opacity="0.6">
+        <animate attributeName="height" from="1" to="35" dur="0.8s" begin="0.35000000000000003s" fill="freeze"/>
+        <animate attributeName="y" from="295" to="261" dur="0.8s" begin="0.35000000000000003s" fill="freeze"/>
+      </rect>
+    </g>
+    <g>
+      <rect x="432" y="258.2" width="34" height="37.8" rx="2" fill="#6EF2C4" fill-opacity="0.7">
+        <animate attributeName="height" from="1" to="37.8" dur="0.8s" begin="0.4s" fill="freeze"/>
+        <animate attributeName="y" from="295" to="258.2" dur="0.8s" begin="0.4s" fill="freeze"/>
+      </rect>
+    </g>
+    <g>
+      <rect x="482" y="272.2" width="34" height="23.8" rx="2" fill="#6EF2C4" fill-opacity="0.5">
+        <animate attributeName="height" from="1" to="23.8" dur="0.8s" begin="0.45s" fill="freeze"/>
+        <animate attributeName="y" from="295" to="272.2" dur="0.8s" begin="0.45s" fill="freeze"/>
+      </rect>
+    </g>
+    <g>
+      <rect x="532" y="272.2" width="34" height="23.8" rx="2" fill="#6EF2C4" fill-opacity="0.5">
+        <animate attributeName="height" from="1" to="23.8" dur="0.8s" begin="0.5s" fill="freeze"/>
+        <animate attributeName="y" from="295" to="272.2" dur="0.8s" begin="0.5s" fill="freeze"/>
+      </rect>
+    </g>
+    <g>
+      <rect x="582" y="272.2" width="34" height="23.8" rx="2" fill="#6EF2C4" fill-opacity="0.5">
+        <animate attributeName="height" from="1" to="23.8" dur="0.8s" begin="0.55s" fill="freeze"/>
+        <animate attributeName="y" from="295" to="272.2" dur="0.8s" begin="0.55s" fill="freeze"/>
+      </rect>
+    </g>
+  <line x1="32" y1="296" x2="620" y2="296" stroke="#ffffff" stroke-opacity="0.07"/>
+
+  <line x1="668" y1="54" x2="668" y2="284" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <text x="704" y="84" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" letter-spacing="2" fill="#94A3B0">LEETCODE / DSA</text>
+
+  <g transform="translate(770 172)">
+    <circle r="56" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="10"/>
+    <g transform="rotate(-90)">
+      <circle r="56" fill="none" stroke="#6EF2C4" stroke-width="10" stroke-linecap="round" stroke-dasharray="185.6 166.3" stroke-dashoffset="0">
+        <animate attributeName="stroke-dasharray" from="0 351.9" to="185.6 166.3" dur="1s" fill="freeze"/>
+      </circle>
+      <circle r="56" fill="none" stroke="#F3C98B" stroke-width="10" stroke-linecap="round" stroke-dasharray="148.8 203.1" stroke-dashoffset="-185.6">
+        <animate attributeName="stroke-dasharray" from="0 351.9" to="148.8 203.1" dur="1s" fill="freeze"/>
+      </circle>
+      <circle r="56" fill="none" stroke="#FF8C8C" stroke-width="10" stroke-linecap="round" stroke-dasharray="17.5 334.4" stroke-dashoffset="-334.4">
+        <animate attributeName="stroke-dasharray" from="0 351.9" to="17.5 334.4" dur="1s" fill="freeze"/>
+      </circle>
+    </g>
+    <text x="0" y="-2" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#E9EEF4">201</text>
+    <text x="0" y="16" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="7.5" letter-spacing="2" fill="#94A3B0">SOLVED</text>
+  </g>
+
+    <g transform="translate(850 152)">
+      <circle cx="0" cy="-3" r="3.5" fill="#6EF2C4"/>
+      <text x="12" y="0" font-size="9" letter-spacing="1.1" fill="#94A3B0">EASY</text>
+      <text x="286" y="0" text-anchor="end" font-size="11.5" font-weight="700" fill="#E9EEF4">106</text>
+      <rect x="0" y="10" width="286" height="3" rx="1.5" fill="#ffffff" fill-opacity="0.06"/>
+      <rect x="0" y="10" width="0" height="3" rx="1.5" fill="#6EF2C4">
+        <animate attributeName="width" from="0" to="150.8" dur="0.9s" begin="0.2s" fill="freeze"/>
+      </rect>
+    </g>
+    <g transform="translate(850 190)">
+      <circle cx="0" cy="-3" r="3.5" fill="#F3C98B"/>
+      <text x="12" y="0" font-size="9" letter-spacing="1.1" fill="#94A3B0">MEDIUM</text>
+      <text x="286" y="0" text-anchor="end" font-size="11.5" font-weight="700" fill="#E9EEF4">85</text>
+      <rect x="0" y="10" width="286" height="3" rx="1.5" fill="#ffffff" fill-opacity="0.06"/>
+      <rect x="0" y="10" width="0" height="3" rx="1.5" fill="#F3C98B">
+        <animate attributeName="width" from="0" to="120.9" dur="0.9s" begin="0.35s" fill="freeze"/>
+      </rect>
+    </g>
+    <g transform="translate(850 228)">
+      <circle cx="0" cy="-3" r="3.5" fill="#FF8C8C"/>
+      <text x="12" y="0" font-size="9" letter-spacing="1.1" fill="#94A3B0">HARD</text>
+      <text x="286" y="0" text-anchor="end" font-size="11.5" font-weight="700" fill="#E9EEF4">10</text>
+      <rect x="0" y="10" width="286" height="3" rx="1.5" fill="#ffffff" fill-opacity="0.06"/>
+      <rect x="0" y="10" width="0" height="3" rx="1.5" fill="#FF8C8C">
+        <animate attributeName="width" from="0" to="14.2" dur="0.9s" begin="0.5s" fill="freeze"/>
+      </rect>
+    </g>
+
+  <text x="704" y="286" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" letter-spacing="1.2" fill="#5c6b78">leetcode.com/u/SkeletorPirate</text>
+  <text x="1168" y="286" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" letter-spacing="1.2" fill="#5c6b78">AUTO-REFRESHED DAILY</text>
+</svg>

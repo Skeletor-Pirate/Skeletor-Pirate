@@ -1,37 +1,37 @@
-import { Routes, Route, Navigate } from 'react-router-dom';
-import Layout from './components/Layout';
-import Home from './pages/Home';
-import DatasetExplorer from './pages/DatasetExplorer';
-import AIAnalyst from './pages/AIAnalyst';
-import EDA from './pages/EDA';
-import Statistics from './pages/Statistics';
-import MLLab from './pages/MLLab';
-import Dashboards from './pages/Dashboards';
-import Insights from './pages/Insights';
-import Reports from './pages/Reports';
-import DataQuality from './pages/DataQuality';
-import Assignments from './routes/grading/Assignments';
-import GradingInterface from './routes/grading/GradingInterface';
+import { About } from '@/components/About'
+import { Contact, Footer } from '@/components/Contact'
+import { Experience } from '@/components/Experience'
+import { Hero } from '@/components/Hero'
+import { Marquee } from '@/components/Marquee'
+import { Nav } from '@/components/Nav'
+import { OpenSource } from '@/components/OpenSource'
+import { Research } from '@/components/Research'
+import { Work } from '@/components/Work'
 
 export default function App() {
   return (
-    <Routes>
-      <Route element={<Layout />}>
-        <Route path="/" element={<Home />} />
-        <Route path="/datasets/:id" element={<DatasetExplorer />} />
-        <Route path="/analyst/:id" element={<AIAnalyst />} />
-        <Route path="/eda/:id" element={<EDA />} />
-        <Route path="/statistics/:id" element={<Statistics />} />
-        <Route path="/ml/:id" element={<MLLab />} />
-        <Route path="/dashboards/:id" element={<Dashboards />} />
-        <Route path="/insights/:id" element={<Insights />} />
-        <Route path="/reports/:id" element={<Reports />} />
-        <Route path="/quality/:id" element={<DataQuality />} />
-        {/* Grading Routes */}
-        <Route path="/assignments" element={<Assignments />} />
-        <Route path="/grade/:id" element={<GradingInterface />} />
-        <Route path="*" element={<Navigate to="/" replace />} />
-      </Route>
-    </Routes>
-  );
+    <div className="noise relative min-h-[100dvh]">
+      <a
+        href="#work"
+        className="fixed left-4 top-4 z-[70] -translate-y-24 rounded-md bg-mint px-4 py-2 text-sm font-medium text-[#04110c] transition-transform focus:translate-y-0"
+      >
+        Skip to selected work
+      </a>
+
+      <Nav />
+
+      <main>
+        <Hero />
+        <Marquee />
+        <About />
+        <Work />
+        <Experience />
+        <Research />
+        <OpenSource />
+        <Contact />
+      </main>
+
+      <Footer />
+    </div>
+  )
 }

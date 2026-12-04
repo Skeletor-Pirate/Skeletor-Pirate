@@ -1,23 +1,20 @@
 {
-  "name": "aidata-frontend",
+  "name": "saksham-chawla-profile",
   "private": true,
-  "version": "0.1.0",
+  "version": "2.0.0",
   "type": "module",
+  "description": "Personal site and systems engineering profile for Saksham Chawla.",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
-    "@radix-ui/react-select": "^2.3.7",
-    "axios": "^1.20.0",
+    "framer-motion": "^11.15.0",
     "lucide-react": "^0.468.0",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "react-dropzone": "^14.4.1",
-    "react-router-dom": "^6.28.0",
-    "recharts": "^2.15.4",
-    "zustand": "^5.0.15"
+    "react-dom": "^18.3.1"
   },
   "devDependencies": {
     "@types/react": "^18.3.18",

@@ -1,9 +1,11 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-import path from 'path'
+import path from 'node:path'
 
 export default defineConfig({
   plugins: [react()],
+  // Served as a project page from https://skeletor-pirate.github.io/Skeletor-Pirate/
+  base: '/Skeletor-Pirate/',
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),
@@ -11,12 +13,6 @@ export default defineConfig({
   },
   server: {
     port: 3000,
-    proxy: {
-      '/api': {
-        target: 'http://localhost:8000',
-        changeOrigin: true,
-      },
-    },
   },
   build: {
     outDir: 'dist',
