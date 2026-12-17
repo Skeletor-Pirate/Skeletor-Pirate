@@ -140,7 +140,7 @@ export function Experience() {
         >
           <span className="inline-flex items-center gap-2.5 text-[13px] text-ink/80">
             <GitPullRequest size={15} className="text-mint/80" aria-hidden />
-            {ossTotal} merged pull requests across OWASP, watchdog, AnyPS5, and CareSentry
+            {ossTotal} merged pull requests across OWASP, DefectDojo, OpenMRS, watchdog, AnyPS5, and CareSentry
           </span>
           <span className="link-arrow group-hover:text-mint">
             Verify on GitHub <ArrowUpRight size={12} aria-hidden />
