@@ -240,12 +240,11 @@ export const openSource: { org: string; repos: OpenSourceRepo[] }[] = [
       },
       {
         name: 'CheatSheetSeries',
-        merged: 4,
-        detail: 'Added server-side enforcement and conversation integrity guidance, and refined XML Security and XXE Prevention; memory access control PR in review.',
-        prs: ['#3101', '#2954', '#2953', '#2904'],
+        merged: 5,
+        detail: 'Added server-side enforcement and conversation integrity guidance, memory access control, and refined XML Security and XXE Prevention.',
+        prs: ['#3207', '#3101', '#2954', '#2953', '#2904'],
         link: 'https://github.com/OWASP/CheatSheetSeries/pulls?q=author%3ASkeletor-Pirate',
         lang: 'Python',
-        extra: { label: '#3207 in review', link: 'https://github.com/OWASP/CheatSheetSeries/pull/3207' },
       },
       {
         name: 'juice-shop/juice-shop',
