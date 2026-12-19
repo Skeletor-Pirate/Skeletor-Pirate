@@ -24,7 +24,7 @@ export const roles = [
 
 export const heroStats = [
   { value: 201, suffix: '', label: 'DSA problems solved', note: 'LeetCode · 106E / 85M / 10H' },
-  { value: 18, suffix: '', label: 'Merged upstream PRs', note: 'OWASP · watchdog · AnyPS5 · CareSentry' },
+  { value: 25, suffix: '', label: 'Merged upstream PRs', note: 'OWASP · watchdog · AnyPS5 · CareSentry' },
   { value: 9.0, suffix: '', label: 'SGPA, semester 1', decimals: 1, note: 'B.Tech CSE · Graphic Era' },
   { value: 1, suffix: '', label: 'IEEE publication', note: 'ICACT 2026 · EEG stress detection' },
 ]
@@ -323,6 +323,19 @@ export const openSource: { org: string; repos: OpenSourceRepo[] }[] = [
         links: [{ label: '#8758', href: 'https://github.com/antrea-io/antrea/pull/8758' }],
         link: 'https://github.com/antrea-io/antrea/pull/8758',
         lang: 'Go',
+        inReview: true,
+      },
+      {
+        name: 'aboutcode-org/univers',
+        merged: 0,
+        detail: 'Canonical Maven version hashing and dpkg-comparison Debian version equality.',
+        prs: [],
+        links: [
+          { label: '#223', href: 'https://github.com/aboutcode-org/univers/pull/223' },
+          { label: '#231', href: 'https://github.com/aboutcode-org/univers/pull/231' },
+        ],
+        link: 'https://github.com/aboutcode-org/univers/pulls?q=author%3ASkeletor-Pirate',
+        lang: 'Python',
         inReview: true,
       },
     ],

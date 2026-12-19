@@ -37,7 +37,7 @@ I'm **Saksham Chawla** — a Computer Science undergraduate at **Graphic Era Dee
 
 First place at **Algorush (Utopia Tech Fest 2026)**, **Most Innovative Project** at the Kiro Build Challenge, and co-author of an **IEEE ICACT 2026** paper on cross-subject EEG stress detection. I also contribute upstream — **25 merged pull requests**, including **12 in GSoC-participating orgs** (OWASP, DefectDojo, OpenMRS), plus `watchdog`, AnyPS5 and CareSentry.
 
-> **Currently:** building verifiable agent runtimes and low-latency tooling · reading post-quantum KEMs, order-book microstructure, and eBPF internals · open to **2026 systems, infrastructure, and product engineering internships**.
+> **Currently:** building verifiable agent runtimes and low-latency tooling · reading post-quantum KEMs, order-book microstructure, and eBPF internals · open to **2027 systems, infrastructure, and product engineering internships**.
 
 <table>
   <tr>
@@ -182,6 +182,8 @@ First place at **Algorush (Utopia Tech Fest 2026)**, **Most Innovative Project**
 
 **In review:** [cve-lite-cli #2073](https://github.com/OWASP/cve-lite-cli/pull/2073) (approved) · [openmrs-core #6807, #6805, #6714, #6452, #6451](https://github.com/openmrs/openmrs-core/pulls?q=author%3ASkeletor-Pirate) · [OpenCost #4364](https://github.com/opencost/opencost/pull/4364) · [Antrea #8758](https://github.com/antrea-io/antrea/pull/8758) · [univers #223, #231](https://github.com/aboutcode-org/univers/pulls?q=author%3ASkeletor-Pirate).
 
+**Reviewing:** verified fixes in [cve-lite-cli #2276, #2283](https://github.com/OWASP/cve-lite-cli/pulls?q=is%3Apr+reviewed-by%3ASkeletor-Pirate) and [CheatSheetSeries #3234, #3236, #3255, #3257](https://github.com/OWASP/CheatSheetSeries/pulls?q=is%3Apr+reviewed-by%3ASkeletor-Pirate).
+
 <br />
 
 ## Recognition
@@ -239,7 +241,7 @@ First place at **Algorush (Utopia Tech Fest 2026)**, **Most Innovative Project**
 
 ## Contact
 
-I'm open to **2026 internships** and collaborations in systems, infrastructure, security, and product engineering. If you have a hard problem with a measurable finish line, my inbox is open.
+I'm open to **2027 internships** and collaborations in systems, infrastructure, security, and product engineering. If you have a hard problem with a measurable finish line, my inbox is open.
 
 <div align="center">
 

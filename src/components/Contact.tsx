@@ -70,7 +70,7 @@ export function Contact() {
 
         <Reveal delay={0.1}>
           <p className="mt-6 max-w-xl text-[15px] leading-relaxed text-muted">
-            I&apos;m looking for 2026 internships and collaborations in systems, infrastructure, security,
+            I&apos;m looking for 2027 internships and collaborations in systems, infrastructure, security,
             and product engineering. If you have a hard problem with a measurable finish line, I&apos;d like
             to hear about it.
           </p>
@@ -131,7 +131,7 @@ export function Contact() {
             transition={{ duration: 4, repeat: Infinity }}
           >
             <span className="h-1.5 w-1.5 rounded-full bg-mint" aria-hidden />
-            Available for Summer 2026 · replies within 24h
+            Available for Summer 2027 · replies within 24h
           </motion.div>
         </Reveal>
       </div>
