@@ -24,7 +24,7 @@ export const roles = [
 
 export const heroStats = [
   { value: 201, suffix: '', label: 'DSA problems solved', note: 'LeetCode · 106E / 85M / 10H' },
-  { value: 27, suffix: '', label: 'Merged upstream PRs', note: 'OWASP · watchdog · AnyPS5 · CareSentry' },
+  { value: 30, suffix: '', label: 'Merged upstream PRs', note: 'OWASP · watchdog · AnyPS5 · CareSentry' },
   { value: 9.0, suffix: '', label: 'SGPA, semester 1', decimals: 1, note: 'B.Tech CSE · Graphic Era' },
   { value: 1, suffix: '', label: 'IEEE publication', note: 'ICACT 2026 · EEG stress detection' },
 ]

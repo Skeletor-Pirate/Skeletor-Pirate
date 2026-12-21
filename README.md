@@ -25,7 +25,7 @@
 
 <br /><br />
 
-<img src="assets/hud-status.svg" width="100%" alt="System online — 201 LeetCode problems, 27 merged PRs, 1 IEEE paper, 9.0 SGPA" />
+<img src="assets/hud-status.svg" width="100%" alt="System online — 201 LeetCode problems, 30 merged PRs, 1 IEEE paper, 9.0 SGPA" />
 
 </div>
 
@@ -35,7 +35,7 @@
 
 I'm **Saksham Chawla** — a Computer Science undergraduate at **Graphic Era Deemed to be University** and a **Software Development Intern at GridSphere**. I build systems where correctness is measurable and performance is part of the spec: carbon-aware post-quantum schedulers in Go, C++20 market-data tooling, verifiable reinforcement-learning loops, and full-stack features that ship to a live product.
 
-First place at **Algorush (Utopia Tech Fest 2026)**, **Most Innovative Project** at the Kiro Build Challenge, and co-author of an **IEEE ICACT 2026** paper on cross-subject EEG stress detection. I also contribute upstream — **27 merged pull requests**, including **14 in GSoC-participating orgs** (OWASP, DefectDojo, OpenMRS), plus `watchdog`, AnyPS5 and CareSentry.
+First place at **Algorush (Utopia Tech Fest 2026)**, **Most Innovative Project** at the Kiro Build Challenge, and co-author of an **IEEE ICACT 2026** paper on cross-subject EEG stress detection. I also contribute upstream — **30 merged pull requests**, including **17 in GSoC-participating orgs** (OWASP, DefectDojo, OpenMRS), plus `watchdog`, AnyPS5 and CareSentry.
 
 > **Currently:** building verifiable agent runtimes and low-latency tooling · reading post-quantum KEMs, order-book microstructure, and eBPF internals · open to **2027 systems, infrastructure, and product engineering internships**.
 
@@ -179,7 +179,7 @@ First place at **Algorush (Utopia Tech Fest 2026)**, **Most Innovative Project**
 | Emulation | [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5/pull/14295) | **1** | C++ fix for `libSceAgc` inactive workload stream packets from DCB calls |
 | Clinical | [FROSTY-MUG/CareSentry](https://github.com/FROSTY-MUG/CareSentry/pulls?q=author%3ASkeletor-Pirate) | **4** | Hermes Studio attention workbench and a deterministic clinical gate |
 
-**27 merged PRs total — 14 in GSoC-participating orgs** (OWASP 12, DefectDojo 1, OpenMRS 1).
+**30 merged PRs total — 17 in GSoC-participating orgs** (OWASP 15, DefectDojo 1, OpenMRS 1).
 
 **In review:** [openmrs-core #6807, #6805, #6714, #6452, #6451](https://github.com/openmrs/openmrs-core/pulls?q=author%3ASkeletor-Pirate) · [OpenCost #4364](https://github.com/opencost/opencost/pull/4364) · [Antrea #8758](https://github.com/antrea-io/antrea/pull/8758) · [univers #223, #231](https://github.com/aboutcode-org/univers/pulls?q=author%3ASkeletor-Pirate) · [pipecd #7848](https://github.com/pipe-cd/pipecd/pull/7848).
 
