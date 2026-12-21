@@ -24,7 +24,7 @@ export const roles = [
 
 export const heroStats = [
   { value: 201, suffix: '', label: 'DSA problems solved', note: 'LeetCode · 106E / 85M / 10H' },
-  { value: 25, suffix: '', label: 'Merged upstream PRs', note: 'OWASP · watchdog · AnyPS5 · CareSentry' },
+  { value: 27, suffix: '', label: 'Merged upstream PRs', note: 'OWASP · watchdog · AnyPS5 · CareSentry' },
   { value: 9.0, suffix: '', label: 'SGPA, semester 1', decimals: 1, note: 'B.Tech CSE · Graphic Era' },
   { value: 1, suffix: '', label: 'IEEE publication', note: 'ICACT 2026 · EEG stress detection' },
 ]
@@ -231,12 +231,19 @@ export const openSource: { org: string; repos: OpenSourceRepo[] }[] = [
     repos: [
       {
         name: 'cve-lite-cli',
-        merged: 4,
-        detail: 'Fixed empty-scan errors, --prod-only reporting, multi-folder JSON output, and test-type gates; Pipfile.lock support approved and pending merge.',
-        prs: ['#1891', '#1870', '#1700', '#1687'],
+        merged: 5,
+        detail: 'Fixed empty-scan errors, --prod-only reporting, multi-folder JSON output, test-type gates, and Pipfile.lock support under --python.',
+        prs: ['#2073', '#1891', '#1870', '#1700', '#1687'],
         link: 'https://github.com/OWASP/cve-lite-cli/pulls?q=author%3ASkeletor-Pirate',
         lang: 'TypeScript',
-        extra: { label: '#2073 approved', link: 'https://github.com/OWASP/cve-lite-cli/pull/2073' },
+      },
+      {
+        name: 'legacy2mcp',
+        merged: 1,
+        detail: 'Added a SAP ASE (Sybase) database dialect with catalog-backed metadata, parameter binding and TOP n row caps; SQS queue adapter in progress.',
+        prs: ['#259'],
+        link: 'https://github.com/OWASP/legacy2mcp/pulls?q=author%3ASkeletor-Pirate',
+        lang: 'Python',
       },
       {
         name: 'CheatSheetSeries',
@@ -336,6 +343,16 @@ export const openSource: { org: string; repos: OpenSourceRepo[] }[] = [
         ],
         link: 'https://github.com/aboutcode-org/univers/pulls?q=author%3ASkeletor-Pirate',
         lang: 'Python',
+        inReview: true,
+      },
+      {
+        name: 'pipe-cd/pipecd',
+        merged: 0,
+        detail: 'Fail the deployment stage cleanly when no deploy target is configured, instead of panicking the plugin process.',
+        prs: [],
+        links: [{ label: '#7848', href: 'https://github.com/pipe-cd/pipecd/pull/7848' }],
+        link: 'https://github.com/pipe-cd/pipecd/pull/7848',
+        lang: 'Go',
         inReview: true,
       },
     ],
