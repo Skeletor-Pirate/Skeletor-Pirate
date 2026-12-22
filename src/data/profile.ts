@@ -149,12 +149,6 @@ export const moreProjects = [
     repo: 'https://github.com/Skeletor-Pirate/WildWatch-AI',
     stack: 'Python · NVIDIA NIM',
   },
-  {
-    name: 'Genome_Firewall',
-    description: 'Genomic sequence screening engine with a local biosecurity console and JSON reporting pipeline.',
-    repo: 'https://github.com/Skeletor-Pirate/Genome_Firewall',
-    stack: 'C++ · Python',
-  },
 ]
 
 export const experience = [
@@ -239,9 +233,9 @@ export const openSource: { org: string; repos: OpenSourceRepo[] }[] = [
       },
       {
         name: 'legacy2mcp',
-        merged: 1,
-        detail: 'Added a SAP ASE (Sybase) database dialect with catalog-backed metadata, parameter binding and TOP n row caps; SQS queue adapter in progress.',
-        prs: ['#259'],
+        merged: 4,
+        detail: 'Added a SAP ASE (Sybase) database dialect, SQS queue adapter, analysis risk table, and Fastify route detection.',
+        prs: ['#294', '#290', '#287', '#259'],
         link: 'https://github.com/OWASP/legacy2mcp/pulls?q=author%3ASkeletor-Pirate',
         lang: 'Python',
       },

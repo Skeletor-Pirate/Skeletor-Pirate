@@ -129,7 +129,7 @@ First place at **Algorush (Utopia Tech Fest 2026)**, **Most Innovative Project**
   </tr>
 </table>
 
-<sub>Also in the archive: <a href="https://github.com/Skeletor-Pirate/WildWatch-AI">WildWatch-AI</a> (NVIDIA NIM/Nemotron wildlife early warning) · <a href="https://github.com/Skeletor-Pirate/Genome_Firewall">Genome_Firewall</a> (genomic sequence screening &amp; biosecurity console).</sub>
+<sub>Also in the archive: <a href="https://github.com/Skeletor-Pirate/WildWatch-AI">WildWatch-AI</a> (NVIDIA NIM/Nemotron wildlife early warning).</sub>
 
 <br />
 
@@ -171,7 +171,7 @@ First place at **Algorush (Utopia Tech Fest 2026)**, **Most Innovative Project**
 | :--- | :--- | :---: | :--- |
 | AppSec | [OWASP/cve-lite-cli](https://github.com/OWASP/cve-lite-cli/pulls?q=author%3ASkeletor-Pirate) | **5** | Empty-scan errors, `--prod-only` reporting, multi-folder JSON output, test-type gates, and [`#2073`](https://github.com/OWASP/cve-lite-cli/pull/2073) Pipfile.lock support |
 | AppSec | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries/pulls?q=author%3ASkeletor-Pirate) | **5** | Server-side enforcement & conversation integrity, memory access control, XML Security & XXE guidance · [`#3207`](https://github.com/OWASP/CheatSheetSeries/pull/3207) merged |
-| AppSec | [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp/pulls?q=author%3ASkeletor-Pirate) | **1** | SAP ASE (Sybase) database dialect with catalog-backed metadata, parameter binding and `TOP n` row caps · [`#259`](https://github.com/OWASP/legacy2mcp/pull/259) merged |
+| AppSec | [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp/pulls?q=author%3ASkeletor-Pirate) | **4** | SAP ASE (Sybase) database dialect, SQS queue adapter, analysis risk table, and Fastify route detection · [`#259`](https://github.com/OWASP/legacy2mcp/pull/259), [`#287`](https://github.com/OWASP/legacy2mcp/pull/287), [`#290`](https://github.com/OWASP/legacy2mcp/pull/290), [`#294`](https://github.com/OWASP/legacy2mcp/pull/294) merged |
 | AppSec | [OWASP Juice Shop](https://github.com/juice-shop/juice-shop/pull/3562) | **1** | Unhandled promise rejection fix in basket quantity validation |
 | AppSec | [DefectDojo](https://github.com/DefectDojo/django-DefectDojo/pull/16711) | **1** | Freshly generated API keys shown once and no longer re-rotated on browser refresh |
 | Clinical | [openmrs/openmrs-core](https://github.com/openmrs/openmrs-core/pulls?q=author%3ASkeletor-Pirate) | **1** | `TRUNK-6468` JUnit tests for `OpenmrsUtil.getFileAsString` · 5 PRs in review |
