@@ -22,7 +22,7 @@
     <animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/>
   </circle>
   <text x="46" y="36" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" letter-spacing="2.2" fill="#6EF2C4">TELEMETRY / LIVE</text>
-  <text x="1168" y="36" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" letter-spacing="1.6" fill="#5c6b78">UPDATED Dec 26, 2026</text>
+  <text x="1168" y="36" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" letter-spacing="1.6" fill="#5c6b78">UPDATED Dec 27, 2026</text>
 
   <text x="32" y="84" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" letter-spacing="2" fill="#94A3B0">GITHUB · LAST 12 MONTHS</text>
   <text x="30" y="140" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-2" fill="#E9EEF4">457</text>
@@ -44,39 +44,39 @@
 
   <text x="32" y="248" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8.5" letter-spacing="1.8" fill="#5c6b78">WEEKLY ACTIVITY</text>
     <g>
-      <rect x="32" y="273.8" width="34" height="22.2" rx="2" fill="#6EF2C4" fill-opacity="0.5">
-        <animate attributeName="height" from="1" to="22.2" dur="0.8s" begin="0s" fill="freeze"/>
-        <animate attributeName="y" from="295" to="273.8" dur="0.8s" begin="0s" fill="freeze"/>
+      <rect x="32" y="286.5" width="34" height="9.5" rx="2" fill="#6EF2C4" fill-opacity="0.3">
+        <animate attributeName="height" from="1" to="9.5" dur="0.8s" begin="0s" fill="freeze"/>
+        <animate attributeName="y" from="295" to="286.5" dur="0.8s" begin="0s" fill="freeze"/>
       </rect>
     </g>
     <g>
-      <rect x="82" y="286.5" width="34" height="9.5" rx="2" fill="#6EF2C4" fill-opacity="0.3">
-        <animate attributeName="height" from="1" to="9.5" dur="0.8s" begin="0.05s" fill="freeze"/>
-        <animate attributeName="y" from="295" to="286.5" dur="0.8s" begin="0.05s" fill="freeze"/>
+      <rect x="82" y="289.7" width="34" height="6.3" rx="2" fill="#6EF2C4" fill-opacity="0.3">
+        <animate attributeName="height" from="1" to="6.3" dur="0.8s" begin="0.05s" fill="freeze"/>
+        <animate attributeName="y" from="295" to="289.7" dur="0.8s" begin="0.05s" fill="freeze"/>
       </rect>
     </g>
     <g>
-      <rect x="132" y="289.7" width="34" height="6.3" rx="2" fill="#6EF2C4" fill-opacity="0.3">
-        <animate attributeName="height" from="1" to="6.3" dur="0.8s" begin="0.1s" fill="freeze"/>
-        <animate attributeName="y" from="295" to="289.7" dur="0.8s" begin="0.1s" fill="freeze"/>
+      <rect x="132" y="273.8" width="34" height="22.2" rx="2" fill="#6EF2C4" fill-opacity="0.5">
+        <animate attributeName="height" from="1" to="22.2" dur="0.8s" begin="0.1s" fill="freeze"/>
+        <animate attributeName="y" from="295" to="273.8" dur="0.8s" begin="0.1s" fill="freeze"/>
       </rect>
     </g>
     <g>
-      <rect x="182" y="273.8" width="34" height="22.2" rx="2" fill="#6EF2C4" fill-opacity="0.5">
-        <animate attributeName="height" from="1" to="22.2" dur="0.8s" begin="0.15000000000000002s" fill="freeze"/>
-        <animate attributeName="y" from="295" to="273.8" dur="0.8s" begin="0.15000000000000002s" fill="freeze"/>
+      <rect x="182" y="276.2" width="34" height="19.8" rx="2" fill="#6EF2C4" fill-opacity="0.4">
+        <animate attributeName="height" from="1" to="19.8" dur="0.8s" begin="0.15000000000000002s" fill="freeze"/>
+        <animate attributeName="y" from="295" to="276.2" dur="0.8s" begin="0.15000000000000002s" fill="freeze"/>
       </rect>
     </g>
     <g>
-      <rect x="232" y="276.2" width="34" height="19.8" rx="2" fill="#6EF2C4" fill-opacity="0.4">
-        <animate attributeName="height" from="1" to="19.8" dur="0.8s" begin="0.2s" fill="freeze"/>
-        <animate attributeName="y" from="295" to="276.2" dur="0.8s" begin="0.2s" fill="freeze"/>
+      <rect x="232" y="274.6" width="34" height="21.4" rx="2" fill="#6EF2C4" fill-opacity="0.5">
+        <animate attributeName="height" from="1" to="21.4" dur="0.8s" begin="0.2s" fill="freeze"/>
+        <animate attributeName="y" from="295" to="274.6" dur="0.8s" begin="0.2s" fill="freeze"/>
       </rect>
     </g>
     <g>
-      <rect x="282" y="274.6" width="34" height="21.4" rx="2" fill="#6EF2C4" fill-opacity="0.5">
-        <animate attributeName="height" from="1" to="21.4" dur="0.8s" begin="0.25s" fill="freeze"/>
-        <animate attributeName="y" from="295" to="274.6" dur="0.8s" begin="0.25s" fill="freeze"/>
+      <rect x="282" y="282.5" width="34" height="13.5" rx="2" fill="#6EF2C4" fill-opacity="0.4">
+        <animate attributeName="height" from="1" to="13.5" dur="0.8s" begin="0.25s" fill="freeze"/>
+        <animate attributeName="y" from="295" to="282.5" dur="0.8s" begin="0.25s" fill="freeze"/>
       </rect>
     </g>
     <g>
@@ -86,15 +86,15 @@
       </rect>
     </g>
     <g>
-      <rect x="382" y="282.5" width="34" height="13.5" rx="2" fill="#6EF2C4" fill-opacity="0.4">
-        <animate attributeName="height" from="1" to="13.5" dur="0.8s" begin="0.35000000000000003s" fill="freeze"/>
-        <animate attributeName="y" from="295" to="282.5" dur="0.8s" begin="0.35000000000000003s" fill="freeze"/>
+      <rect x="382" y="279.4" width="34" height="16.6" rx="2" fill="#6EF2C4" fill-opacity="0.4">
+        <animate attributeName="height" from="1" to="16.6" dur="0.8s" begin="0.35000000000000003s" fill="freeze"/>
+        <animate attributeName="y" from="295" to="279.4" dur="0.8s" begin="0.35000000000000003s" fill="freeze"/>
       </rect>
     </g>
     <g>
-      <rect x="432" y="279.4" width="34" height="16.6" rx="2" fill="#6EF2C4" fill-opacity="0.4">
-        <animate attributeName="height" from="1" to="16.6" dur="0.8s" begin="0.4s" fill="freeze"/>
-        <animate attributeName="y" from="295" to="279.4" dur="0.8s" begin="0.4s" fill="freeze"/>
+      <rect x="432" y="280.9" width="34" height="15.1" rx="2" fill="#6EF2C4" fill-opacity="0.4">
+        <animate attributeName="height" from="1" to="15.1" dur="0.8s" begin="0.4s" fill="freeze"/>
+        <animate attributeName="y" from="295" to="280.9" dur="0.8s" begin="0.4s" fill="freeze"/>
       </rect>
     </g>
     <g>
@@ -104,15 +104,15 @@
       </rect>
     </g>
     <g>
-      <rect x="532" y="280.9" width="34" height="15.1" rx="2" fill="#6EF2C4" fill-opacity="0.4">
-        <animate attributeName="height" from="1" to="15.1" dur="0.8s" begin="0.5s" fill="freeze"/>
-        <animate attributeName="y" from="295" to="280.9" dur="0.8s" begin="0.5s" fill="freeze"/>
+      <rect x="532" y="254" width="34" height="42" rx="2" fill="#6EF2C4" fill-opacity="0.7">
+        <animate attributeName="height" from="1" to="42" dur="0.8s" begin="0.5s" fill="freeze"/>
+        <animate attributeName="y" from="295" to="254" dur="0.8s" begin="0.5s" fill="freeze"/>
       </rect>
     </g>
     <g>
-      <rect x="582" y="254" width="34" height="42" rx="2" fill="#6EF2C4" fill-opacity="0.7">
-        <animate attributeName="height" from="1" to="42" dur="0.8s" begin="0.55s" fill="freeze"/>
-        <animate attributeName="y" from="295" to="254" dur="0.8s" begin="0.55s" fill="freeze"/>
+      <rect x="582" y="294" width="34" height="2" rx="2" fill="#6EF2C4" fill-opacity="0.2">
+        <animate attributeName="height" from="1" to="2" dur="0.8s" begin="0.55s" fill="freeze"/>
+        <animate attributeName="y" from="295" to="294" dur="0.8s" begin="0.55s" fill="freeze"/>
       </rect>
     </g>
   <line x1="32" y1="296" x2="620" y2="296" stroke="#ffffff" stroke-opacity="0.07"/>
